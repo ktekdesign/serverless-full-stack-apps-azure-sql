@@ -2,5 +2,12 @@
   "dependencies": {
     "mssql": "^8.1.2",
     "node-fetch": "^2.6.1"
+  },
+  "overrides": {
+    "form-data": "^4.0.4",
+    "@types/node-fetch": {
+      "form-data": "^3.0.5"
+    },
+    "jsonwebtoken": "^9.0.0"
   }
 }
